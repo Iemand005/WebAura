@@ -4,7 +4,7 @@ const ASUS_VID = 0x0B05;
 
 class Aura {
 
-	/** @type {HIDDevice?} */
+	/** @type {HIDDevice | null} */
 	device = null;
 
 	usagePage = 0xFF31;
